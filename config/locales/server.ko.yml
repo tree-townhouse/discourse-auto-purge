@@ -1,0 +1,9 @@
+ko:
+  site_settings:
+    auto_purge_deleted_posts_enabled: "오래된 삭제 게시물을 자동 영구 삭제합니다."
+    auto_purge_deleted_posts_retention_days: "deleted_at 기준으로 이 일수보다 오래된 삭제 게시물을 영구 삭제합니다."
+    auto_purge_deleted_posts_batch_size: "하루 한 번 실행할 때 처리할 최대 후보 게시물 수입니다."
+    auto_purge_deleted_posts_include_private_messages: "삭제된 개인 메시지도 영구 삭제합니다. 명확히 필요한 경우가 아니라면 끄는 것을 권장합니다."
+    auto_purge_deleted_posts_dry_run: "시험 실행: 실제 삭제하지 않고 삭제 대상만 로그에 기록합니다."
+  auto_purge_deleted_posts:
+    context: "%{days}일 보존기간 경과로 자동 영구 삭제"

@@ -1,0 +1,9 @@
+en:
+  site_settings:
+    auto_purge_deleted_posts_enabled: "Enable automatic permanent deletion of old soft-deleted posts."
+    auto_purge_deleted_posts_retention_days: "Permanently delete posts whose deleted_at is older than this many days."
+    auto_purge_deleted_posts_batch_size: "Maximum number of candidate posts processed per daily run."
+    auto_purge_deleted_posts_include_private_messages: "Also permanently delete old deleted private-message posts. Leave disabled unless explicitly needed."
+    auto_purge_deleted_posts_dry_run: "Dry run only: log what would be deleted without permanently deleting anything."
+  auto_purge_deleted_posts:
+    context: "Automatically permanently purged after %{days} days"

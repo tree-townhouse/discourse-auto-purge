@@ -1,0 +1,19 @@
+plugins:
+  auto_purge_deleted_posts_enabled:
+    default: false
+
+  auto_purge_deleted_posts_retention_days:
+    default: 90
+    min: 7
+    max: 3650
+
+  auto_purge_deleted_posts_batch_size:
+    default: 200
+    min: 1
+    max: 2000
+
+  auto_purge_deleted_posts_include_private_messages:
+    default: false
+
+  auto_purge_deleted_posts_dry_run:
+    default: true
